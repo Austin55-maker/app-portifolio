@@ -1,0 +1,6 @@
+{
+  "name": "Premium Digits Portfolio",
+  "description": "A premium developer portfolio showcasing multiple apps from the Premium Digits Google Play Console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
